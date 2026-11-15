@@ -1,6 +1,6 @@
 # 11/14 Study Notes: Grading, Retrieval, Prompt Tuning, and Evening Tuning Experiments (Full Day)
 
-Nov 14, 2026 · Hanting Zhang
+Nov 14, 2026 · Jiandong Zhang
 
 ## 1. Results at a glance
 
