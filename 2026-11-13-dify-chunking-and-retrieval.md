@@ -1,6 +1,6 @@
 # 11/13 Study Notes: Dify Knowledge-Base Chunking and Retrieval Experiments
 
-Nov 13, 2026 · Hanting Zhang
+Nov 13, 2026 · Jiandong Zhang
 
 ## What I did today
 
