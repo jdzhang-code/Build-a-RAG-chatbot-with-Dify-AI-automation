@@ -4,6 +4,8 @@ An AI assistant that answers engineering questions about electronic component da
 
 This repository is my **development log**: dated notes from building, testing and tuning the system. It is written for anyone building a RAG chatbot over technical documents. The code, corpus, prompts and keys are not published here.
 
+Demo Website Link:https://udify.app/chat/z0B1YCUp73ot96GT
+
 ---
 
 ## What the assistant can do
