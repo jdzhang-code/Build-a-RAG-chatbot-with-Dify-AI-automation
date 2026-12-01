@@ -1,4 +1,4 @@
-# Dev Log — November 26, 2026
+# 2026-11-26 daily note
 
 Datasheet Q&A assistant: a retrieval-augmented (RAG) system that answers engineering questions from electronic-component datasheets.
 
